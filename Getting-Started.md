@@ -1,5 +1,5 @@
 To compile the application, you need to have the following tools installed:
-* [.NET Core SDK](https://dotnet.microsoft.com/download)
+* [.NET Core 8.0 SDK](https://dotnet.microsoft.com/download)
 * [Node.js](https://nodejs.org/en/download/)
 
 Then, you can run the following commands:
