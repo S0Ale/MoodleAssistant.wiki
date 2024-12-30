@@ -1,4 +1,4 @@
-## Getting Started ##
+### Getting Started
 
 To compile and run the application, you need to have the following tools installed:
 * [.NET Core 8.0 SDK](https://dotnet.microsoft.com/download)
