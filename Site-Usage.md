@@ -17,3 +17,7 @@ Image parameter | <code>[\*[[IMAGE-parameter]]*]</code>
 The CSV file must contain the **values** for the parameters. The first row of the CSV file must contain the name of the parameters.
 
 You can find more informations about the two files at the [Tutorial page](https://moodleassistant.azurewebsites.net/Tutorial) of the demo.
+
+- - -
+If you need to test the output of the tool, you can use the [Moodle Sandbox](https://sandbox.moodledemo.net/) and try to import your questions.
+- [How to import questions in Moodle](https://docs.moodle.org/403/en/Import_questions#How_do_you_create_XML_files_to_enable_import_of_images?)
