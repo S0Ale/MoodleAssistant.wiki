@@ -2,8 +2,13 @@ A demo of the application is available at [moodleassistant.azurewebsites.net](ht
 If you want to deploy the application on Azure, you can follow the [official guide](https://docs.microsoft.com/en-us/azure/app-service/app-service-web-get-started-dotnet).
 
 ### Publish ###
+
 To publish the application, you can run the following commands:
 ```bash
+# Clone the repository
+git clone https://github.com/S0Ale/MoodleAssistant.git
+
+# You must be in the root directory of the project
 dotnet publish MoodleAssistant -c Release
 ```
 

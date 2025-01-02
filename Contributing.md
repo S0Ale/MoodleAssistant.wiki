@@ -14,10 +14,24 @@ If you're using Linux, please follow the [official guide](https://learn.microsof
 
 ### Step 1: Repository
 
-Now you can clone the repository:
+Firstly, you need to fork the repository, then clone it:
 ```bash
-git clone https://github.com/S0Ale/MoodleAssistant.git
+git clone https://github.com/<your_name>/MoodleAssistant.git
 ```
+
+Then create another branch:
+```bash
+git checkout -b feature-name
+```
+
+After you made your changes, you can commit them and push:
+```bash
+git commit -am 'Add new feature' # commit
+git push origin feature-name # push
+```
+
+Now, you can create a new Pull Request to propose your changes to this repository.
+**ATTENTION**: before making the pull request, make sure the app runs and run tests! See the steps below to know how to do it.
 
 ### Step 2: Compile & Run the app
 
@@ -29,7 +43,7 @@ dotnet build # build the application
 dotnet run # Run the application
 ```
 
-You can also open the project or the solution and run with your preferred IDE/Editor (e.g. Visual Studio).
+You can also open the project or the solution and run with your preferred IDE/Editor (e.g. Visual Studio, Rider, ...).
 
 ### Step 4: Test the application
 
