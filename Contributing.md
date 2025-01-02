@@ -23,14 +23,30 @@ git clone https://github.com/S0Ale/MoodleAssistant.git
 
 Then, you can run the following commands:
 ```bash
-cd MoodleAssistant/MoodleAssistant # Go to the project folder
+# You must be in the root directory of the project
+cd MoodleAssistant # Go to the project folder
 dotnet build # build the application
 dotnet run # Run the application
 ```
 
 You can also open the project or the solution and run with your preferred IDE/Editor (e.g. Visual Studio).
 
-### Step 3: End
+### Step 4: Test the application
+
+You can test the application by running these commands:
+```bash
+# You must be in the root directory of the project
+
+# Unit tests
+cd MoodleAssistant.UnitTest
+dotnet test
+
+# Integration tests (NOTE: you must have an instance of the app already running)
+cd MoodleAssistant.IntegrationTest
+dotnet test
+```
+
+### Step 5: End
 
 Now you're all good to go to begin contributing!
 We recommend you to follow these steps:
