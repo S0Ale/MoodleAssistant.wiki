@@ -1,7 +1,9 @@
+### Demo
+
 A demo of the application is available at [moodleassistant.azurewebsites.net](https://moodleassistant.azurewebsites.net/).
 If you want to deploy the application on Azure, you can follow the [official guide](https://docs.microsoft.com/en-us/azure/app-service/app-service-web-get-started-dotnet).
 
-### Publish ###
+### Publish
 
 To publish the application, you can run the following commands:
 ```bash
