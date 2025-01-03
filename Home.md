@@ -2,7 +2,7 @@ Welcome to MoodleAssistant!
 
 ## What is MoodleAssistant?
 
-MoodleAssistant is a tool to replicate Moodle XML questions with different parameters, all from one Moodle XML question and a CSV file.
+MoodleAssistant is a tool to replicate Moodle XML questions with different parameters, using one Moodle XML question and a CSV file.
 
 ## Getting Started
 
