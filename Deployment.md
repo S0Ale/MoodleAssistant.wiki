@@ -15,7 +15,7 @@ git clone https://github.com/S0Ale/MoodleAssistant.git
 
 To publish the application, you can run the following commands:
 ```bash
-# You must be in the root directory of the project
+# Ensure you are in the project's root directory
 dotnet publish MoodleAssistant -c Release
 ```
 

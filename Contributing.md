@@ -37,7 +37,7 @@ Now, you can create a new Pull Request to propose your changes to this repositor
 
 Then, you can run the following commands:
 ```bash
-# You must be in the root directory of the project
+# Ensure you are in the project's root directory
 cd MoodleAssistant # Go to the project folder
 dotnet build # build the application
 dotnet run # Run the application
@@ -49,7 +49,7 @@ You can also open the project or the solution and run with your preferred IDE/Ed
 
 You can test the application by running these commands:
 ```bash
-# You must be in the root directory of the project
+# Ensure you are in the project's root directory
 
 # Unit tests
 cd MoodleAssistant.UnitTest
