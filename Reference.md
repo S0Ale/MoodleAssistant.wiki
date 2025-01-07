@@ -40,3 +40,7 @@ This diagram shows the two input files flow when the user submits them. The proc
 - **Validation**: handles the validation of the two files (e.g., invalid format, invalid type, empty file). If successful, the process produces a valid XML document and a list of all the CSV rows. After validation, the system displays an analysis of the template question (e.g., the number of questions/answers and parameters) to the user. If the question includes file-type parameters, a form is shown to upload the required files, which will undergo the same validation process.
 - **Merge**: manages the merging process, taking the template document, the CSV list, and any required files as input, and producing the merged question variants as output.
 - **Preview**: displays a preview of the merged question variants to the user.
+
+## Code Documentation
+
+Heres you can find the [code documentation](https://github.com/S0Ale/MoodleAssistant/tree/master/docs).
