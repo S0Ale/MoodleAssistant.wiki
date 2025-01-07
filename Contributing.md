@@ -64,4 +64,4 @@ dotnet test
 
 Now you're all good to go to begin contributing!
 We recommend you to follow these steps:
-- Learn more about MoodleAssistant at the [Reference Page]()
+- Learn more about MoodleAssistant at the [Reference Page](https://github.com/S0Ale/MoodleAssistant/wiki/Reference)
