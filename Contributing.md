@@ -50,13 +50,7 @@ You can also open the project or the solution and run with your preferred IDE/Ed
 You can test the application by running these commands:
 ```bash
 # Ensure you are in the project's root directory
-
-# Unit tests
 cd MoodleAssistant.UnitTest
-dotnet test
-
-# Integration tests (NOTE: you must have an instance of the app already running)
-cd MoodleAssistant.IntegrationTest
 dotnet test
 ```
 
