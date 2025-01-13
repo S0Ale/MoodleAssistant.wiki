@@ -27,7 +27,7 @@ More informations are available at the [official documentation](https://learn.mi
 #### Docker
 
 Before you begin, you need to have Docker installed.
-If you do not know Docker please see the [official guide](https://docs.docker.com/get-started/)
+If you do not know Docker please see the [official guide](https://docs.docker.com/get-started/).
 
 To create a Docker container for the application, follow these steps:
 
