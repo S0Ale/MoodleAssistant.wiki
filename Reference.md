@@ -1,7 +1,7 @@
 ## Architecture
 
-MoodleAssistant is a SPA (Single Page Application) built with Blazor Server: 
-this means that uses the [Blazor Server hosting model](https://learn.microsoft.com/en-us/dotnet/architecture/blazor-for-web-forms-developers/hosting-models#blazor-server-apps)
+MoodleAssistant is an SPA (Single Page Application) built with Blazor: 
+the app inside the `master` branch uses the [Blazor Server hosting model](https://learn.microsoft.com/en-us/dotnet/architecture/blazor-for-web-forms-developers/hosting-models#blazor-server-apps), but there's a version made with the [Blazor WebAssembly hosting model](https://learn.microsoft.com/en-us/dotnet/architecture/blazor-for-web-forms-developers/hosting-models#blazor-webassembly-apps)
 
 ### Blazor
 
@@ -12,6 +12,10 @@ The method for specifying where components render and how they are connected for
 ### Blazor Server
 
 In Blazor Server applications, components execute on the server. UI events triggered in the browser are transmitted to the server through a real-time connection. These events are routed to the appropriate component instances, which then render and produce a UI diff. The diff is serialized and sent back to the browser, where it updates the DOM.
+
+### Blazor WebAssembly
+
+With Blazor WebAssembly, the apps execute directly on the browser on a .NET runtime, based on WebAssembly. The .NET runtime is downloaded with the app, along with the app assembly and any required dependencies. No browser plugins or extensions are required.
 
 ### MoodleAssistant
 
@@ -43,4 +47,4 @@ This diagram shows the two input files flow when the user submits them. The proc
 
 ## Code Documentation
 
-Heres you can find the [code documentation](https://github.com/S0Ale/MoodleAssistant/tree/master/docs/moodleassistant).
+Here you can find the [code documentation](https://github.com/S0Ale/MoodleAssistant/tree/master/docs/moodleassistant).
