@@ -1,7 +1,7 @@
 ## Architecture
 
 MoodleAssistant is an SPA (Single Page Application) built with Blazor: 
-the app inside the `master` branch uses the [Blazor Server hosting model](https://learn.microsoft.com/en-us/dotnet/architecture/blazor-for-web-forms-developers/hosting-models#blazor-server-apps), but there's a version made with the [Blazor WebAssembly hosting model](https://learn.microsoft.com/en-us/dotnet/architecture/blazor-for-web-forms-developers/hosting-models#blazor-webassembly-apps)
+the app inside the `master` branch uses the [Blazor Server hosting model](https://learn.microsoft.com/en-us/dotnet/architecture/blazor-for-web-forms-developers/hosting-models#blazor-server-apps), but there's a version made with the [Blazor WebAssembly hosting model](https://learn.microsoft.com/en-us/dotnet/architecture/blazor-for-web-forms-developers/hosting-models#blazor-webassembly-apps).
 
 ### Blazor
 
