@@ -36,6 +36,8 @@ dotnet publish MoodleAssistant -c Release -o release
 The app is published in the `release` folder that should've appeared in the root directory.
 You can then deploy the content of this folder on the host. The app will be served as static files. Any static file server is able to serve the app.
 
+- - -
+
 More informations are available at the [official documentation](https://learn.microsoft.com/en-us/aspnet/core/blazor/host-and-deploy/?view=aspnetcore-8.0).
 
 #### Docker
