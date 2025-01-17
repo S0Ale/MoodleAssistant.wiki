@@ -40,7 +40,7 @@ You can then deploy the content of this folder on the host. The app will be serv
 
 More informations are available at the [official documentation](https://learn.microsoft.com/en-us/aspnet/core/blazor/host-and-deploy/?view=aspnetcore-8.0).
 
-#### Docker
+### Docker
 
 Before you begin, you need to have Docker installed.
 If you do not know Docker please see the [official guide](https://docs.docker.com/get-started/).
@@ -49,6 +49,7 @@ To create a Docker container for the application, follow these steps:
 
 ```bash
 # Ensure you are in the project's root directory
+git checkout dev-wasm # DO THIS TO DEPLOY THE WASM-VERSION
 cd MoodleAssistant
 docker compose up --build
 ```
