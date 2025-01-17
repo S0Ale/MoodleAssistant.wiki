@@ -32,7 +32,7 @@ You can then deploy the content of this folder on the host.
 #### Blazor WebAssembly
 ```bash
 # Ensure you are in the project's root directory
-git checkout dev-wasm # switch branch if needed
+git checkout master-wasm # switch branch if needed
 dotnet publish MoodleAssistant -c Release -o release
 ```
 
@@ -52,7 +52,7 @@ To create a Docker container for the application, follow these steps:
 
 ```bash
 # Ensure you are in the project's root directory
-git checkout dev-wasm # DO THIS TO DEPLOY THE WASM-VERSION
+git checkout master-wasm # DO THIS TO DEPLOY THE WASM-VERSION
 cd MoodleAssistant
 docker compose up --build
 ```
