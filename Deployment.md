@@ -12,6 +12,9 @@ git clone https://github.com/S0Ale/MoodleAssistant.git
 ```
 
 ### Publish
+Before you can publish the application, ensure you have the following tools installed:
+- [.NET Core 8.0 SDK](https://dotnet.microsoft.com/download)
+- [Node.js](https://nodejs.org/en/download/)
 
 To publish the application, you can run the following commands:
 
