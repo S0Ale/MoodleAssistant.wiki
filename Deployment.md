@@ -16,7 +16,7 @@ Before you can publish the application, ensure you have the following tools inst
 - [.NET Core 8.0 SDK](https://dotnet.microsoft.com/download)
 - [Node.js](https://nodejs.org/en/download/)
 
-To publish the application, you can run the following commands:
+Then you can run the following commands:
 
 #### Blazor Server
 ```bash
