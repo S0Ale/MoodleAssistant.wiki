@@ -47,4 +47,4 @@ This diagram shows the two input files flow when the user submits them. The proc
 
 ## Code Documentation
 
-Here you can find the [code documentation](https://github.com/S0Ale/MoodleAssistant/tree/master/docs/moodleassistant).
+Here you can find the [code documentation](https://github.com/S0Ale/MoodleAssistant/blob/master/docs/moodleassistant/index.md).
