@@ -17,3 +17,4 @@ Check out the [Deployment section](https://github.com/S0Ale/MoodleAssistant/wiki
 ### I want to contribute to MoodleAssistant
 
 Head over to the [Contributing section](https://github.com/S0Ale/MoodleAssistant/wiki/Contributing) for guidance on setting up and contributing to the project.
+- [Reference page](https://github.com/S0Ale/MoodleAssistant/wiki/Reference)
