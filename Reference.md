@@ -48,7 +48,7 @@ This diagram shows the two input files flow when the user submits them. The proc
 Inputs:
 - **Moodle XML template question**;
 - **CSV file**;
-- **Image or MS Office file** (if file-type parameters are present);
+- **Image or MS Office files** (if file-type parameters are present);
 
 Outputs:
 - **Merged Moodle XML file**
