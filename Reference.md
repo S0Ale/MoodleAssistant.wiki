@@ -45,6 +45,14 @@ This diagram shows the two input files flow when the user submits them. The proc
 - **Merge**: manages the merging process, taking the template document, the CSV list, and any required files as input, and producing the merged question variants as output.
 - **Preview**: displays a preview of the merged question variants to the user.
 
+Inputs:
+- **Moodle XML template question**;
+- **CSV file**;
+- **Image or MS Office file** (if file-type parameters are present);
+
+Outputs:
+- **Merged Moodle XML file**
+
 ## Code Documentation
 
 Here you can find the [code documentation](https://github.com/S0Ale/MoodleAssistant/blob/master/docs/moodleassistant/index.md).
