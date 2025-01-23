@@ -8,12 +8,12 @@ MoodleAssistant is a tool designed to replicate Moodle XML questions by generati
 
 ### I only want to use the tool
 
-Go to the [Usage section](https://github.com/S0Ale/MoodleAssistant/wiki/Site-Usage) to learn how to use the tool demo.
+Visit the [Usage section](https://github.com/S0Ale/MoodleAssistant/wiki/Site-Usage) section to learn how to use the tool and explore the demo.
 
 ### I want to deploy the app
 
-Go to the [Deployment section](https://github.com/S0Ale/MoodleAssistant/wiki/Deployment) to learn how to deploy the app.
+Check out the [Deployment section](https://github.com/S0Ale/MoodleAssistant/wiki/Deployment) section for instructions on how to deploy the app.
 
 ### I want to contribute to MoodleAssistant
 
-Go to the [Contributing section](https://github.com/S0Ale/MoodleAssistant/wiki/Contributing) to learn how to set up for contribute to the project.
+Head over to the [Contributing section](https://github.com/S0Ale/MoodleAssistant/wiki/Contributing) section for guidance on setting up and contributing to the project.
