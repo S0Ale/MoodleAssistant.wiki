@@ -3,7 +3,7 @@ Here's the link to the [Live Demo.](https://moodleassistant.azurewebsites.net/) 
 ### Usage ###
 
 To generate your questions, you need two files:
-* a **template question**, written with the Moodle XML format (you can write the question from scratch, or write it in Moodle an then export it)
+* a **template question**, written with the Moodle XML format (you can write the question from scratch, or write it in Moodle an then export it. Make sure not to check the "Write category to file" option before exporting your question.)
 * a **CSV file**.
 
 The template question must contain **parameters**. There are different type of parameters:
