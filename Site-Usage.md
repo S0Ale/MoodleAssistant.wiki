@@ -34,7 +34,7 @@ Spain | Madrid
 
 ### File-type parameters
 
-To use parameters with the format <code>[\*[[IMAGE-parameter]]*]</code>, the names of the uploaded files must match exactly the values of their corresponding parameter names.
+To use parameters in the format <code>[\*[[IMAGE-parameter]]*]</code>, ensure that the uploaded file names exactly match the values of their corresponding parameter names.
 
 #### Example
 
