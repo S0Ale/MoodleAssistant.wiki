@@ -32,6 +32,22 @@ The app is divided into four main groups:
 - **Services** (`Services` namespace): Provides the services used by both the Presentation and Logic groups. These services are injected into components and classes via Dependency Injection.
 - **Common**: contains all the common error types and exceptions used in the application.
 
+#### Question template types
+
+The application supports multiple types of template questions through the use of an Abstract Factory pattern, which provides generic interfaces and classes implemented for each question type:
+
+- **ITemplateModel**: validates the template file.
+- **IAnalyzer**: analyzes the template question document (used to display the text and all the answers and to highlight the parameters);
+- **ParameterHandler**: manages parameters within the template question.
+- **IMerger**: handles the merging of questions.
+- **IPreviewHandler**: generates preview data for merged questions using the PreviewItem class.
+- **IReplicatorFactory**: creates instances of all the above interfaces.
+- **Format and FormatExtension**: define the question formats.
+
+These interfaces need to be implemented or modified whenever a new type of template question is added.
+
+Currently, the application supports only questions in [Moodle XML](https://docs.moodle.org/405/en/Moodle_XML_format) format.
+
 ### Input flow
 
 <kbd>
@@ -46,12 +62,12 @@ This diagram shows the two input files flow when the user submits them. The proc
 - **Preview**: displays a preview of the merged question variants to the user.
 
 Inputs:
-- **Moodle XML template question**;
+- **Template question**;
 - **CSV file**;
 - **Image or MS Office files** (if file-type parameters are present);
 
 Outputs:
-- **Merged Moodle XML file**
+- **Merged question file**
 
 ## Code Documentation
 
